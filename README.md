@@ -1,13 +1,13 @@
-# <REPO_NAME>
+# lib-weather
 
 a description
 
 ## Installation
 
-To install <REPO_NAME>, use npm:
+To install lib-weather, use npm:
 
 ```bash
-npm install @oliverlorenz/<REPO_NAME>
+npm install @oliverlorenz/lib-weather
 ```
 
 ## Usage
@@ -15,7 +15,7 @@ npm install @oliverlorenz/<REPO_NAME>
 Weather data is fetched from [Open-Meteo](https://open-meteo.com/) — no API key required. Provide a location as either coordinates or a place name (resolved via geocoding), and a start/end time range. Hourly values are returned for temperature, precipitation, wind and humidity.
 
 ```ts
-import { WeatherService } from '@oliverlorenz/<REPO_NAME>';
+import { WeatherService } from '@oliverlorenz/lib-weather';
 
 const weatherService = WeatherService.createInstance();
 
@@ -41,7 +41,7 @@ for (const point of result.hourly) {
 Coordinates can also be resolved directly via the geocoding domain:
 
 ```ts
-import { GeocodingService } from '@oliverlorenz/<REPO_NAME>';
+import { GeocodingService } from '@oliverlorenz/lib-weather';
 
 const geocodingService = GeocodingService.createInstance();
 const location = await geocodingService.findCoordinatesByNameOrFail('Berlin');
