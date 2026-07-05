@@ -1,0 +1,9 @@
+## 1.0.0 (2026-07-05)
+
+### Features
+
+* add weather domain backed by Open-Meteo ([#11](https://github.com/oliverlorenz/lib-weather/issues/11)) ([141190f](https://github.com/oliverlorenz/lib-weather/commit/141190ff1b1d2dd33244502fefbc190f0fdd6bd3)), closes [#10](https://github.com/oliverlorenz/lib-weather/issues/10)
+
+### Bug Fixes
+
+* replace <REPO_NAME> template placeholder with lib-weather ([#14](https://github.com/oliverlorenz/lib-weather/issues/14)) ([b18436b](https://github.com/oliverlorenz/lib-weather/commit/b18436b95955f58ed1a0b2c26fa382df204f0c25)), closes [#13](https://github.com/oliverlorenz/lib-weather/issues/13)
