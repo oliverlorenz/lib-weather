@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/oliverlorenz/lib-weather/compare/v1.0.0...v1.1.0) (2026-07-06)
+
+### Features
+
+* add WMO weather code to hourly forecast and a condition mapper ([#15](https://github.com/oliverlorenz/lib-weather/issues/15)) ([746f51a](https://github.com/oliverlorenz/lib-weather/commit/746f51a18f8b234c10048e17d7350588b64c27fa))
+
 ## 1.0.0 (2026-07-05)
 
 ### Features
