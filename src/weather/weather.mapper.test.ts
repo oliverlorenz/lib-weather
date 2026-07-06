@@ -15,6 +15,7 @@ describe('WeatherMapper', () => {
           windspeed_10m: [12.4, 14.1],
           winddirection_10m: [220, 225],
           relative_humidity_2m: [88, 90],
+          weathercode: [0, 61],
         },
       };
 
@@ -34,6 +35,7 @@ describe('WeatherMapper', () => {
           windspeed_10m: [0],
           winddirection_10m: [0],
           relative_humidity_2m: [0],
+          weathercode: [0],
         },
       };
 
@@ -53,6 +55,7 @@ describe('WeatherMapper', () => {
           windspeed_10m: [0],
           winddirection_10m: [0],
           relative_humidity_2m: [0],
+          weathercode: [0],
         },
       };
 
@@ -72,6 +75,7 @@ describe('WeatherMapper', () => {
           windspeed_10m: [],
           winddirection_10m: [],
           relative_humidity_2m: [],
+          weathercode: [],
         },
       };
 

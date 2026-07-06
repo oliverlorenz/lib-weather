@@ -16,6 +16,7 @@ const HOURLY_VARIABLES = [
   'windspeed_10m',
   'winddirection_10m',
   'relative_humidity_2m',
+  'weathercode',
 ].join(',');
 
 function toDateParam(date: Date): string {
