@@ -19,6 +19,7 @@ export class WeatherMapper {
       windSpeed: raw.hourly.windspeed_10m[index],
       windDirection: raw.hourly.winddirection_10m[index],
       relativeHumidity: raw.hourly.relative_humidity_2m[index],
+      weatherCode: raw.hourly.weathercode[index],
     }));
 
     return {

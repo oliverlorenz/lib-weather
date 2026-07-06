@@ -10,6 +10,8 @@ export type TimeRange = {
   end: Date;
 };
 
+export type WeatherCondition = 'clear' | 'cloudy' | 'fog' | 'rain' | 'snow' | 'thunderstorm';
+
 export type HourlyWeatherPoint = {
   time: Date;
   temperature: number;
@@ -17,6 +19,7 @@ export type HourlyWeatherPoint = {
   windSpeed: number;
   windDirection: number;
   relativeHumidity: number;
+  weatherCode: number;
 };
 
 export type HourlyWeatherResult = {
@@ -34,5 +37,6 @@ export type RawHourlyWeatherApiResponse = {
     windspeed_10m: number[];
     winddirection_10m: number[];
     relative_humidity_2m: number[];
+    weathercode: number[];
   };
 };

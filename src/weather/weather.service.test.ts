@@ -16,6 +16,7 @@ const raw: RawHourlyWeatherApiResponse = {
     windspeed_10m: [12.4, 14.1],
     winddirection_10m: [220, 225],
     relative_humidity_2m: [88, 90],
+    weathercode: [0, 61],
   },
 };
 
